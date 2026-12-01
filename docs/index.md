@@ -26,6 +26,8 @@ badge: "7조 연구보고서"
 
 잎을 잃는 시점은 수목의 생육과도 관련된다. 낙엽활엽수는 잎이 광합성 기능을 유지하는 동안 탄소를 흡수하고, 가을에 잎이 서서히 노화하는 과정에서 질소와 인 등 양분의 일부를 회수한다. 따라서 광합성 기능이 남은 잎이 일찍 떨어지면 그해 광합성을 할 수 있는 기간이 짧아지고, 잎이 급격히 말라 탈락하면 양분을 회수할 기회도 줄어들 수 있다(Estiarte & Peñuelas, 2015). 가뭄기에 관찰된 이른 잎 노화는 이후 수목 상태를 살펴볼 단서가 되기도 한다. Frei et al.(2022)이 2018년 가뭄을 겪은 스위스 북부의 유럽너도밤나무 963그루를 2021년까지 추적한 결과, 누적 고사율은 가뭄 당시 잎이 일찍 노화한 나무에서 7.2%, 정상 시기에 노화한 나무에서 1.3%였다. 잎이 일찍 노화한 집단에서는 수관의 가지가 말라 죽는 피해도 더 컸으며, 가뭄 후 3년째에 일부 회복 징후가 관찰되었다. 이러한 결과는 이른 잎 변화가 한 해에 국지적으로 관찰되더라도 그 위치를 기록해 둘 이유를 보여준다. 이듬해 같은 구역을 다시 찾았을 때 수관이 회복되는지, 쇠약이 이어지는지 확인할 수 있기 때문이다.
 
+조기낙엽의 영향은 잎을 잃은 그해의 수목에만 머물지 않을 수 있다. 전 세계 1,300여 개 산림의 나이테 기록을 분석한 Anderegg et al.(2015)은 심한 가뭄이 끝난 뒤에도 수목의 생장이 평소 수준으로 돌아오기까지 평균 2~4년이 걸렸다고 보고하였다. 가뭄으로 저장 탄소가 줄어든 수목은 병원균과 해충에 대한 방어 능력도 약해질 수 있다(McDowell et al., 2008). 숲 전체로 보면, 온대 낙엽활엽수림에서는 잎이 달려 있는 생육 기간의 길이가 연간 탄소 흡수량을 좌우하므로(Richardson et al., 2010; Keenan et al., 2014), 잎이 일찍 떨어지면 가을철 탄소 흡수도 줄어들 수 있다. 또 가뭄으로 떨어진 잎은 살아 있는 연료를 더 건조하고 불이 붙기 쉬운 마른 연료로 바꾼다(Nolan et al., 2020). 우리나라는 11월 1일부터 12월 15일까지를 가을철 산불조심기간으로 정하고 있으며, 2025년 이 기간에는 산불이 53건 발생해 예년보다 21% 많았다(산림청, 2026b). 다만 이 연구들은 가뭄이나 생육 기간 전반을 다룬 것으로, 국내 숲에서 조기낙엽이 이러한 결과로 이어지는지는 아직 확인되지 않았다. 그렇기 때문에 조기낙엽이 나타난 위치와 시기를 기록해 두면, 이후 같은 구역에서 수목 상태와 낙엽층의 변화를 다시 확인하는 출발점이 된다.
+
 이러한 기록은 보전 가치가 높은 산림에서 현장 점검의 우선순위를 정하는 데에도 활용될 수 있다. 부산 금정산 범어사계곡의 식생을 조사한 김정호 외(2011)는 개서어나무와 여러 낙엽활엽수가 함께 자라는 군락에서 종다양도가 높게 나타났으며, 이 일대 개서어나무군락의 지속적인 보전·관리가 필요하다고 보았다. 기존 식생조사를 통해 어떤 군락이 어디에 분포하고 왜 보전할 가치가 있는지는 알려져 있다. 여기에 평소보다 일찍 잎이 변한 구역과 시기에 관한 기록이 더해지면, 관리자는 어느 군락의 수목 상태를 먼저 확인할지 판단할 수 있다. 북한산에서는 보도된 현상이 주변 숲에서도 나타났는지가, 범어사계곡에서는 보전이 필요한 낙엽활엽수림에 유사한 변화가 있었는지가 각각 현장 관리와 관련된 질문이 된다.
 
 ![그림 2](figures/fig3_location.png)
@@ -539,7 +541,7 @@ Google Earth Engine(GEE)에서 대상지와 분석 기간에 해당하는 Sentin
 
 **① 격자 크기와 판정 기준.** 이번 분석은 가로세로 50 m 격자 단위로 판정하였다. 그래서 몇 그루에서만 나타난 잎 마름이나 숲 가장자리의 좁은 변화는 격자 평균에 묻혔을 수 있다. 또 2020~2025년 같은 시기보다 뚜렷하게 낮은 상태가 15일 단위로 두 번 연속 이어져야 의심 구역으로 판정하므로, 한 번만 낮았던 변화는 일시적인 관측 오류와 함께 빠진다. 이 기준은 잘못 잡는 경우를 줄이는 대신 작은 변화를 놓칠 수 있다.
 
-**② 침엽수림 보정의 영향.** 보정은 낙엽활엽수림과 주변 침엽수림이 함께 낮아진 만큼을 날씨나 관측 조건 탓으로 보고 빼는 방법이다. 의심 비율이 높았던 북한산 2023년과 금정산 2020년에는 침엽수림도 함께 낮아져서, 보정 전에 의심으로 잡힌 면적의 73~80%가 보정 후에 빠졌다(표 6-5). 이는 숲 전체에 공통으로 작용한 요인을 걸러 낸 결과로 볼 수 있다. 다만 가뭄이 침엽수림에도 영향을 주었다면, 낙엽활엽수림의 실제 감소까지 함께 빠졌을 가능성이 있다. 한편 늘어나는 소나무재선충병 피해(산림청, 2026)가 기준으로 쓴 침엽수림을 약하게 만들어 보정을 왜곡했을 가능성도 살펴보았다. 그러나 2026년 두 산의 침엽수림에서 늦가을까지 계속 낮게 나온 격자는 0.3%로 북한산 2023년(6.0%)·금정산 2020년(8.7%)보다 훨씬 적어서, 그 영향은 작았던 것으로 보인다.
+**② 침엽수림 보정의 영향.** 보정은 낙엽활엽수림과 주변 침엽수림이 함께 낮아진 만큼을 날씨나 관측 조건 탓으로 보고 빼는 방법이다. 의심 비율이 높았던 북한산 2023년과 금정산 2020년에는 침엽수림도 함께 낮아져서, 보정 전에 의심으로 잡힌 면적의 73~80%가 보정 후에 빠졌다(표 6-5). 이는 숲 전체에 공통으로 작용한 요인을 걸러 낸 결과로 볼 수 있다. 다만 가뭄이 침엽수림에도 영향을 주었다면, 낙엽활엽수림의 실제 감소까지 함께 빠졌을 가능성이 있다. 한편 늘어나는 소나무재선충병 피해(산림청, 2026a)가 기준으로 쓴 침엽수림을 약하게 만들어 보정을 왜곡했을 가능성도 살펴보았다. 그러나 2026년 두 산의 침엽수림에서 늦가을까지 계속 낮게 나온 격자는 0.3%로 북한산 2023년(6.0%)·금정산 2020년(8.7%)보다 훨씬 적어서, 그 영향은 작았던 것으로 보인다.
 
 ![그림 7-4](figures/fig7-4_conifer_correction.png)
 
@@ -616,16 +618,23 @@ Google Earth Engine(GEE)에서 대상지와 분석 기간에 해당하는 Sentin
   - 김민경 (2026.10.30). 북한산 단풍 절정인데...말라붙은 잎에 '조기 낙엽'까지. YTN. https://www.ytn.co.kr/_ln/0108_202610301238088261
   - 김정호, 최송현, 최인태, 양순자, 이상철 (2011). 부산 금정산 범어사계곡 낙엽활엽수림의 식생구조. 한국환경생태학회지, 25(4), 581–589. https://koreascience.kr/article/JAKO201134036351113.page
   - 국립산림과학원 (2023.03.29). 2020년 기준 산림공익기능 평가 결과 (보도). https://www.metroseoul.co.kr/article/20230329500012
-  - 산림청 (2026.11.11). 산림청, 소나무재선충병 확산 차단 위해 국비 추가 투입 (보도자료). https://m.korea.kr/briefing/pressReleaseView.do?newsId=156788710
+  - 산림청 (2026a.11.11). 산림청, 소나무재선충병 확산 차단 위해 국비 추가 투입 (보도자료). https://m.korea.kr/briefing/pressReleaseView.do?newsId=156788710
+  - 산림청 (2026b.11.12). [기고문] 가을의 풍요, 작은 불씨 하나에 사라집니다 (안동산림항공관리소장 신승복). 대한민국 정책브리핑. https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788976
   - 기상청 (2020a.09.28). 오늘(28일) 설악산 첫 단풍 시작 (보도자료). https://www.kma.go.kr/kma/flexer/html/press/2020/09/28/ATC202009281459143_d44db6cb-2a9b-4858-9091-42add49c31e6.hwp.files/Sections1.html
   - 기상청 (2020b.11.23). 2020년 가을철 기상특성 (보도자료). https://www.kma.go.kr/kma/flexer/html/press/2020/11/23/ATC202011230946171_5c40ca69-6282-4f2c-9e20-df490b36a2a0.hwp.files/Sections1.html
   - 기상청 (2021.01.13). 2020년, 날씨가 증명한 기후위기 (보도자료). https://www.kma.go.kr/kma/flexer/html/press/2021/01/13/ATC202101131354371_cf018576-18ac-4e0d-ac95-eaad1f26945c.hwp.files/Sections1.html
   - 기상청 국가기후데이터센터 (2026). 계절관측 자료(서울·부산·울산 지점, 은행나무·단풍나무·유명산 단풍, 2019~2026년). 기상자료개방포털, 2026년 11월 26일 조회. https://data.kma.go.kr/data/seasonObs/seasonObsDataList.do?pgmNo=648
   - 부산광역시 (2020.09.04). 부산시, 제9호 태풍 마이삭 피해지역 즉시 정비 돌입 (보도자료). https://www.busan.go.kr/nbtnewsBU/1454324
+  - Anderegg, W. R. L., Schwalm, C., Biondi, F., Camarero, J. J., Koch, G., Litvak, M., et al. (2015). Pervasive drought legacies in forest ecosystems and their implications for carbon cycle models. *Science*, 349(6247), 528–532. https://doi.org/10.1126/science.aab1833
   - Brun, P., Psomas, A., Ginzler, C., Thuiller, W., Zappa, M., & Zimmermann, N. E. (2020). Large-scale early-wilting response of Central European forests to the 2018 extreme drought. *Global Change Biology*, 26(12), 7021–7035. https://doi.org/10.1111/gcb.15360
   - Descals, A., Verger, A., Yin, G., Filella, I., & Peñuelas, J. (2023). Widespread drought-induced leaf shedding and legacy effects on productivity in European deciduous forests. *Remote Sensing in Ecology and Conservation*, 9(1), 76–89. https://doi.org/10.1002/rse2.296
+  - Estiarte, M., & Peñuelas, J. (2015). Alteration of the phenology of leaf senescence and fall in winter deciduous species by climate change: Effects on nutrient proficiency. *Global Change Biology*, 21(3), 1005–1017. https://doi.org/10.1111/gcb.12804
   - Frei, E. R., Gossner, M. M., Vitasse, Y., Queloz, V., Dubach, V., Gessler, A., Ginzler, C., Hagedorn, F., Meusburger, K., Moor, M., Samblás Vives, E., Rigling, A., Uitentuis, I., von Arx, G., Wohlgemuth, T., & Schuldt, B. (2022). European beech dieback after premature leaf senescence during the 2018 drought in northern Switzerland. *Plant Biology*, 24(7), 1132–1145. https://doi.org/10.1111/plb.13467
+  - Keenan, T. F., Gray, J., Friedl, M. A., Toomey, M., Bohrer, G., Hollinger, D. Y., et al. (2014). Net carbon uptake has increased through warming-induced changes in temperate forest phenology. *Nature Climate Change*, 4(7), 598–604. https://doi.org/10.1038/nclimate2253
+  - McDowell, N., Pockman, W. T., Allen, C. D., Breshears, D. D., Cobb, N., Kolb, T., et al. (2008). Mechanisms of plant survival and mortality during drought: Why do some plants survive while others succumb to drought? *New Phytologist*, 178(4), 719–739. https://doi.org/10.1111/j.1469-8137.2008.02436.x
   - Muñoz-Sabater, J., Dutra, E., Agustí-Panareda, A., Albergel, C., Arduini, G., Balsamo, G., et al. (2021). ERA5-Land: A state-of-the-art global reanalysis dataset for land applications. *Earth System Science Data*, 13(9), 4349–4383. https://doi.org/10.5194/essd-13-4349-2021
+  - Nolan, R. H., Blackman, C. J., Resco de Dios, V., Choat, B., Medlyn, B. E., Li, X., Bradstock, R. A., & Boer, M. M. (2020). Linking forest flammability and plant vulnerability to drought. *Forests*, 11(7), 779. https://doi.org/10.3390/f11070779
+  - Richardson, A. D., Black, T. A., Ciais, P., Delbart, N., Friedl, M. A., Gobron, N., et al. (2010). Influence of spring and autumn phenological transitions on forest ecosystem productivity. *Philosophical Transactions of the Royal Society B*, 365(1555), 3227–3246. https://doi.org/10.1098/rstb.2010.0102
 
 [7조 GitHub 저장소](https://github.com/woo0754-hash/surveying2-team-7) · [수업 게시판](https://wonk19.github.io/class2026_02_surveying2/board.html) · [교수님 원본 템플릿](https://github.com/wonk19/class2026_02_surveying2)
 
